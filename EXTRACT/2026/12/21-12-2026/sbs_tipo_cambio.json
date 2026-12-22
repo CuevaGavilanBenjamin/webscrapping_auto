@@ -1,0 +1,42 @@
+[
+    {
+        "moneda": "Dólar de N.A.",
+        "compra": "3.470",
+        "venta": "3.481"
+    },
+    {
+        "moneda": "Dólar Australiano",
+        "compra": "2.243",
+        "venta": "2.243"
+    },
+    {
+        "moneda": "Dólar Canadiense",
+        "compra": "2.231",
+        "venta": "2.619"
+    },
+    {
+        "moneda": "Peso Chileno",
+        "compra": "0.003",
+        "venta": "0.003"
+    },
+    {
+        "moneda": "Libra Esterlina",
+        "compra": "4.147",
+        "venta": "4.660"
+    },
+    {
+        "moneda": "Peso Mexicano",
+        "compra": "0.173",
+        "venta": "0.175"
+    },
+    {
+        "moneda": "Franco Suizo",
+        "compra": "3.800",
+        "venta": "3.800"
+    },
+    {
+        "moneda": "Euro",
+        "compra": "3.557",
+        "venta": "3.749"
+    }
+]
